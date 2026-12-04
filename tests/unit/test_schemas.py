@@ -2,7 +2,6 @@
 
 import pytest
 from medagents.core.constants import (
-    ALLOWED_UNITS,
     LR_UNCONFIRMED,
     TrustTier,
     SCORING_BLOCKED_TIERS,

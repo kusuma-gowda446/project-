@@ -53,3 +53,6 @@ class LogLevel(str, Enum):
     WARNING = "WARNING"
     ERROR = "ERROR"
     CRITICAL = "CRITICAL"
+# The exact Likelihood Ratio value for unconfirmed data (T6).
+# The roadmap rule states: LR_T6 = 1.0
+LR_UNCONFIRMED: float = 1.0

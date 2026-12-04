@@ -14,6 +14,8 @@ class MedAgentsError(Exception):
 class IngestionError(MedAgentsError):
     """Raised when patient data cannot be parsed or validated."""
 
+class InvalidValueError(IngestionError):
+    """Raised when a numeric value is clinically impossible (e.g., negative platelets)."""
 
 class PIILeakError(IngestionError):
     """Raised when de-identification fails and PII remains in output.
