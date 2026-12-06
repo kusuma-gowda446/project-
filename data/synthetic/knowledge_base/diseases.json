@@ -1,0 +1,28 @@
+{
+  "diseases": [
+    {
+      "id": "DIS-DENGUE",
+      "name": "Dengue",
+      "description": "Viral infection transmitted by Aedes mosquitoes.",
+      "symptoms": ["fever", "headache", "body_ache", "low_platelets"],
+      "region": "India (monsoon)",
+      "prior_probability": 0.20
+    },
+    {
+      "id": "DIS-MALARIA",
+      "name": "Malaria",
+      "description": "Parasitic infection transmitted by Anopheles mosquitoes.",
+      "symptoms": ["fever", "chills", "sweating", "headache"],
+      "region": "India (tropical)",
+      "prior_probability": 0.15
+    },
+    {
+      "id": "DIS-SCRUB_TYPHUS",
+      "name": "Scrub Typhus",
+      "description": "Bacterial infection caused by Orientia tsutsugamushi.",
+      "symptoms": ["fever", "eschar", "rash", "headache"],
+      "region": "India (rural)",
+      "prior_probability": 0.10
+    }
+  ]
+}
