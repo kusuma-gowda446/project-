@@ -1,3 +1,4 @@
+
 """Connects to a hosted LLM API (Groq via OpenAI-compatible endpoint)."""
 
 import os
@@ -6,7 +7,7 @@ from openai import OpenAI
 from medagents.core.exceptions import ProposerError
 
 # Load environment variables from .env file
-load_dotenv()
+load_dotenv(override=True)
 
 
 class GroqClient:
