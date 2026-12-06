@@ -36,7 +36,7 @@
 |------|----------|-----------|
 | 2026-12-03 | Use hosted LLM API instead of local Ollama | No local GPU; faster iteration; provider-swappable |
 | 2026-12-03 | `models/openai_client.py` replaces `models/ollama_client.py` | Consistent with hosted API decision |
-
+| 2026-12-06 | Module 2 Data Models: Pydantic BaseModel | Data structures are strictly validated at the boundary. Invalid clinical values (e.g., negative platelets, impossible ages) are rejected before entering the system. |
 ## 7. Open Questions
 - (empty — will grow as we learn)
 | 2026-12-04 | Module 1 Core: Enums, Custom Exceptions, NewTypes | Enforced strict typing for probabilities vs. odds; created a failure hierarchy so specific domain errors (like `TrustTierViolation`) can be caught separately from system errors. |
