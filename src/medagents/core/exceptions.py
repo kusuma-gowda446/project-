@@ -57,3 +57,11 @@ class WorkflowError(MedAgentsError):
 
 class CheckpointNotPassed(WorkflowError):
     """Raised when the pipeline tries to advance without a human checkpoint."""
+# --- Agent / LLM errors ------------------------------------------------------
+
+class ProposerError(MedAgentsError):
+    """Raised when the Candidate Proposer fails (bad JSON, API error, etc.)."""
+
+
+class MockFallbackError(ProposerError):
+    """Raised when the mock model is used where a real LLM is required."""
