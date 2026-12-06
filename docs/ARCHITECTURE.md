@@ -39,3 +39,4 @@
 
 ## 7. Open Questions
 - (empty — will grow as we learn)
+| 2026-12-04 | Module 1 Core: Enums, Custom Exceptions, NewTypes | Enforced strict typing for probabilities vs. odds; created a failure hierarchy so specific domain errors (like `TrustTierViolation`) can be caught separately from system errors. |
