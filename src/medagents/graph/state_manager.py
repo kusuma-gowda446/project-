@@ -68,3 +68,15 @@ class StateManager:
                 edge_type=EdgeType.SUSPECTED.value,
                 trust_tier=event.trust_tier.value,
             )
+    def get_symptoms_from_graph(self, patient_id: str) -> list[str]:
+        """Extract all symptom labels connected to the patient."""
+        symptoms = []
+        if patient_id in self.graph:
+            # Get all outgoing edges from the patient
+            for _, target, data in self.graph.out_edges(patient_id, data=True):
+                if data.get("edge_type") == "HAS_SYMPTOM":
+                    # Get the label of the target node
+                    label = self.graph.nodes[target].get("label", "")
+                    if label:
+                        symptoms.append(label.lower())
+        return symptoms
