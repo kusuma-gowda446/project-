@@ -30,7 +30,9 @@ class ClinicalInput(BaseModel):
 
 class ClinicalResponse(BaseModel):
     candidates: dict
+    audits: dict
     challenges: list[str]
+    recommendations: list[dict]  # <-- Add this line
 
 @app.post("/api/analyze", response_model=ClinicalResponse)
 async def analyze_case(data: ClinicalInput):
